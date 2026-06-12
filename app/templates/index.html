@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container-lg py-5">
+    <!-- Hero Section -->
+    <section class="text-center mb-5">
+        <h1 class="display-4 fw-bold mb-3">
+            <span class="badge bg-primary">SIPEKAR</span>
+        </h1>
+        <h2 class="h3 text-muted mb-4">Sistem Pakar Perencanaan Karir Mahasiswa</h2>
+        <p class="lead mb-4">Dapatkan diagnosis karir yang tepat dan rekomendasi aksi yang konkret</p>
+        
+        <button class="btn btn-primary btn-lg me-2" data-bs-toggle="modal" data-bs-target="#startModal">
+            <i class="bi bi-play-fill"></i> Mulai Konsultasi
+        </button>
+        <a href="#tentang" class="btn btn-outline-primary btn-lg">
+            <i class="bi bi-info-circle"></i> Pelajari Lebih Lanjut
+        </a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="row mb-5">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="display-4 text-primary mb-3">📊</div>
+                    <h5 class="card-title">Diagnosis Fase Karir</h5>
+                    <p class="card-text">Ketahui fase karir kamu saat ini: Fase Kapabilitas, Income Aktif, atau Aset & Passive Income</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="display-4 text-success mb-3">🎯</div>
+                    <h5 class="card-title">Diagnosis Kesiapan Income</h5>
+                    <p class="card-text">Identifikasi hambatan mendasar: Kedalaman, Bukti, Visibilitas, atau Relevansi</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="display-4 text-warning mb-3">💡</div>
+                    <h5 class="card-title">Rekomendasi Konkret</h5>
+                    <p class="card-text">Dapatkan rencana aksi spesifik yang bisa dimulai minggu ini</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="tentang" class="bg-light py-5 rounded mb-5">
+        <div class="container-lg">
+            <h2 class="text-center mb-5">Bagaimana Sistem Ini Bekerja?</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h4 class="mb-3"><span class="badge bg-primary">Langkah 1</span></h4>
+                    <h5>Diagnosis Fase Karir</h5>
+                    <p>Sistem akan bertanya tentang penghasilan aktif, pengalaman, dan investasi kamu. Dari jawaban ini, sistem akan menentukan fase karir kamu saat ini.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="mb-3"><span class="badge bg-success">Langkah 2</span></h4>
+                    <h5>Analisis Mendalam (jika Fase 1)</h5>
+                    <p>Jika kamu berada di Fase Kapabilitas, sistem akan menggali lebih dalam tentang 4 aspek: Kedalaman skill, Bukti portofolio, Visibilitas di jaringan, dan Relevansi pasar.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="mb-3"><span class="badge bg-warning">Langkah 3</span></h4>
+                    <h5>Diagnosis Spesifik</h5>
+                    <p>Berdasarkan analisis, sistem akan memberikan diagnosis spesifik tentang apa hambatan utama kamu dalam menghasilkan income pertama.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="mb-3"><span class="badge bg-info">Langkah 4</span></h4>
+                    <h5>Rekomendasi Konkret</h5>
+                    <p>Dapatkan rencana aksi yang sangat spesifik dan terukur, bukan hanya saran umum. Action items yang bisa dimulai hari ini atau minggu ini.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Framework Section -->
+    <section class="mb-5">
+        <h2 class="text-center mb-4">Tiga Fase Karir Menuju Financial Freedom</h2>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card border-primary h-100">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Fase 1: Kapabilitas</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">
+                            Fokus membangun satu area keahlian yang bernilai bagi orang lain. 
+                        </p>
+                        <small class="text-muted">
+                            ✓ Belajar dengan konsisten<br>
+                            ✓ Hasilkan output nyata<br>
+                            ✓ Bangun portofolio
+                        </small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-success h-100">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">Fase 2: Income Aktif</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">
+                            Menukar kemampuan dengan uang secara konsisten dan terus ditingkatkan.
+                        </p>
+                        <small class="text-muted">
+                            ✓ Stabilkan income<br>
+                            ✓ Scale earnings<br>
+                            ✓ Bangun surplus
+                        </small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card border-warning h-100">
+                    <div class="card-header bg-warning text-dark">
+                        <h5 class="mb-0">Fase 3: Aset & Passive Income</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">
+                            Membangun sistem yang menghasilkan nilai tanpa keterlibatan waktu aktif.
+                        </p>
+                        <small class="text-muted">
+                            ✓ Investasi konsisten<br>
+                            ✓ Diversifikasi aset<br>
+                            ✓ Capai passive income ≥ expenses
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-primary text-white text-center py-5 rounded">
+        <h2 class="mb-3">Siap Mulai Diagnosis Karir?</h2>
+        <p class="lead mb-4">Konsultasi gratis, kapanpun, dimanapun. Tanpa biaya tambahan.</p>
+        <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#startModal">
+            Mulai Konsultasi Sekarang
+        </button>
+    </section>
+</div>
+
+<!-- Start Modal -->
+<div class="modal fade" id="startModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Mulai Konsultasi</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="startForm">
+                    <div class="mb-3">
+                        <label for="userName" class="form-label">Nama (opsional)</label>
+                        <input type="text" class="form-control" id="userName" placeholder="Nama Anda">
+                    </div>
+                    <div class="mb-3">
+                        <label for="userEmail" class="form-label">Email (opsional)</label>
+                        <input type="email" class="form-control" id="userEmail" placeholder="email@contoh.com">
+                    </div>
+                    <p class="small text-muted">
+                        Informasi personal bersifat opsional. Sistem akan menyimpan hasil konsultasi untuk referensi Anda nantinya.
+                    </p>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-primary" id="startBtn">Mulai Konsultasi</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/index.js') }}"></script>
+{% endblock %}
